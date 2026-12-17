@@ -4,7 +4,7 @@
 
 --------------------------------------------------------------------------------
 
-This repository contains the main code for `portrait synthesis from speech` experiments associated with [Retratista](https://github.com/DarkGeekMS/Retratista) application.
+This repository contains the main code for `portrait synthesis from speech` experiments associated with [Retratista](https://github.com/mshawkysabae/Retratista) application.
 
 ## Dependencies
 
